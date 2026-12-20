@@ -1,25 +1,34 @@
 # Neural-Network-from-scratch-in-C
-XOR output prediction neural network written completely from scratch in C without any external libraries!
+Handwritten number prediction neural network written completely from scratch in C without any external libraries!
 
 <h1>How it works?(In Layman terms)</h1>
 If you know basics of a neural network you would know that everything in it works on weights and biases. So we first initialize random weights and biases for each neuron and then propogate forward using formulas to calculate each neuron and finally the output then we compare the output to the expected result and propogate backwards using calculus changing each neuron's weights and biases as we go back and then we repeat and with each loop our network gets better and better till we reach the perfect weight and bias values and our model becomes accurate.
 
-<img width="314" height="739" alt="image" src="https://github.com/user-attachments/assets/f464483b-f809-4d87-b955-be8a3b54ee75" />
+<img width="353" height="1008" alt="image" src="https://github.com/user-attachments/assets/e0d3d27a-cb1f-4f32-b7c6-102ae341a2b9" />
 
 As you can see the first few generations are extremely noisy with many wrong predictions!
 
-<img width="330" height="731" alt="image" src="https://github.com/user-attachments/assets/e6ad5be4-1da4-4ecb-b6c4-afce3fa94833" />
+<img width="383" height="996" alt="image" src="https://github.com/user-attachments/assets/dee42c55-e487-444b-8dea-ca380cbb7565" />
 
 However at later stages the network becomes accurate!
 
-<img width="489" height="97" alt="image" src="https://github.com/user-attachments/assets/9c78c99f-e1d5-492d-b64f-0920375a5e7a" />
+<img width="518" height="490" alt="image" src="https://github.com/user-attachments/assets/bccc43cb-966f-4d61-a6c1-5735756ecfc0" />
+<img width="457" height="488" alt="image" src="https://github.com/user-attachments/assets/92113f57-63ce-46d6-be18-c13c99187b51" />
 
-you can also save the weights and biases in a file!
+Here's how the prediction looks!
 
-<img width="421" height="585" alt="image" src="https://github.com/user-attachments/assets/ceabb7f9-b72b-431c-8d37-9f04b900cab8" />
+<img width="456" height="491" alt="image" src="https://github.com/user-attachments/assets/776fd974-4513-44b3-9e14-de9f2ab55111" />
 
-Also there's a play mode where user can test different combinations after training is done!
+However it's very inaccurate partly because the data it's trained on and the input we give is not very structurally similar as the brush strokes are a bit different in my version and the MNIST version. However a major factor for it's inaccuracy is lack of training data.
 
+<h1>CONTROLS:</h1>
+* LMB to draw
+* RMB to erase
+* F to predict
+* C to clear
+
+<h1>NOTE:</h1>
+Because the dataset was too large for github the executable works on pretrained weights and biases and will directly enter drawing board!
 
 <h1>How to use</h1>
 -download source code<br>
