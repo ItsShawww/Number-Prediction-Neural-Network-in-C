@@ -22,10 +22,10 @@ Here's how the prediction looks!
 However it's very inaccurate partly because the data it's trained on and the input we give is not very structurally similar as the brush strokes are a bit different in my version and the MNIST version. However a major factor for it's inaccuracy is lack of training data.
 
 <h1>CONTROLS:</h1>
-* LMB to draw
-* RMB to erase
-* F to predict
-* C to clear
+* LMB to draw<br>
+* RMB to erase<br>
+* F to predict<br>
+* C to clear<br>
 
 <h1>NOTE:</h1>
 Because the dataset was too large for github the executable works on pretrained weights and biases and will directly enter drawing board!
