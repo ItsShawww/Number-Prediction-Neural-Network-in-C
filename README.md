@@ -36,3 +36,6 @@ Because the dataset was too large for github the executable works on pretrained 
 -inside the build folder run cmake .. <br>
 -then run cmake --build . <br>
 -run the executable!
+
+<h1>AI Usage:</h1>
+AI was used to write the drawing part of the program which uses Raylib!
